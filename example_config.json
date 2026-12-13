@@ -1,0 +1,20 @@
+{
+  "_comment": "Example Test Configuration payload for POST /api/test/start. The dashboard UI builds this for you, but you can also drive the API directly (e.g. with curl) using this shape. target_url must resolve to 127.0.0.1 or localhost.",
+
+  "target_url": "http://127.0.0.1:5000/mock/verify",
+
+  "max_cases": 10000,
+  "concurrency": 10,
+  "delay_ms": 0,
+  "shuffle": false,
+  "stop_on_success": true,
+  "reset_secret": true,
+
+  "lockout_enabled": true,
+  "max_attempts": 500,
+  "lockout_seconds": 1,
+
+  "rate_limit_enabled": true,
+  "rate_limit_count": 300,
+  "rate_limit_window": 1.0
+}
